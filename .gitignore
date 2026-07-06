@@ -66,6 +66,10 @@ target/
 **/vendor/tectonic-cache/*
 !**/vendor/tectonic-cache/.gitkeep
 
+# ── Docs (MkDocs) ───────────────────────────────────────────────
+# The rendered static site is generated from mkdocs/docs/ via `mkdocs build`.
+/mkdocs/site/
+
 # ── Misc / scratch ──────────────────────────────────────────────
 *.tmp
 .cache/

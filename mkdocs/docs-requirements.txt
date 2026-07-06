@@ -1,0 +1,6 @@
+# Documentation toolchain for the EscapeVelocity user guide.
+# Run these from this folder (the mkdocs/ directory):
+#   python3 -m pip install -r docs-requirements.txt
+#   mkdocs serve      # live preview at http://127.0.0.1:8000
+#   mkdocs build      # static site -> ./site  (i.e. mkdocs/site)
+mkdocs-material>=9.5
