@@ -69,6 +69,8 @@ target/
 # ── Docs (MkDocs) ───────────────────────────────────────────────
 # The rendered static site is generated from mkdocs/docs/ via `mkdocs build`.
 /mkdocs/site/
+# Build-time virtualenv (created by the Vercel install command / local builds).
+/mkdocs/.venv/
 
 # ── Misc / scratch ──────────────────────────────────────────────
 *.tmp
